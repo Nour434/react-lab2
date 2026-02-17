@@ -7,7 +7,7 @@ function App() {
     age: 21,
     track: "Computer Science"
     function sayHello() {
-    return "Hello from my React app!";
+    return 
   }
   };
   return (
